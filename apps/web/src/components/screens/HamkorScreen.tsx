@@ -178,7 +178,7 @@ export function HamkorScreen() {
       }
     }
     if (!current) return;
-    const origin = typeof window !== "undefined" ? window.location.origin : "https://mammo.uz";
+    const origin = typeof window !== "undefined" ? window.location.origin : "https://screening.mammo.uz";
     const url = `${origin}/tg?next=${encodeURIComponent(`/hamkor?kod=${current}`)}`;
     const text = dict.partner.inviteShareText;
     const webApp = getTelegramWebApp();

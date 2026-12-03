@@ -214,7 +214,7 @@ export function getMilestoneForWeek(week: number): WeeklyMilestone {
 // rad etilgandan keyin shu yechimga kelindi). `week2` fayli yo'q (to'plamda
 // yetishmaydi) — eng yaqin haftaga (1) tushadi. Fayllar
 // `apps/web/public/embryo/week<N>.jpg`'da, WEB'da to'g'ridan-to'g'ri,
-// MOBIL'da `https://mammo.uz/embryo/week<N>.jpg` orqali (statik fayllar
+// MOBIL'da `https://screening.mammo.uz/embryo/week<N>.jpg` orqali (statik fayllar
 // faqat web ilovada joylashgan, alohida CDN yo'q — 3D meva modellari bilan
 // bir xil naqsh).
 const EMBRYO_MISSING_WEEKS: Record<number, number> = { 2: 1 };

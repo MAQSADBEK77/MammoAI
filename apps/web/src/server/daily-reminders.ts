@@ -37,7 +37,7 @@ const REMINDER_PUSH_TITLE = "MammoAI 🌸";
 // Manzil `/tg` orqali o'tadi — Telegram `web_app` tugmasi Mini App
 // autentifikatsiya sahifasiga ishora qilishi kerak, u esa `?next=` bo'yicha
 // kerakli ekranga o'tkazadi.
-const MINI_APP_BASE_URL = "https://mammo.uz";
+const MINI_APP_BASE_URL = "https://screening.mammo.uz";
 const LOG_DEEP_LINK = `${MINI_APP_BASE_URL}/tg?next=${encodeURIComponent("/asosiy?log=1")}`;
 // REMIND-02: sozlashni tugatmaganlar uchun tugma qayd oynasini emas,
 // onboardingni ochadi — ular uchun "belgilash" oynasining o'zi ma'nosiz.

@@ -20,7 +20,7 @@ import { FORCED_LIGHT_PREFIXES } from "@/lib/theme-routes";
 // (o'zbek matnida ENG KO'P uchraydiganlaridan) ko'rinmay/tushib qolgan edi.
 const nunito = Nunito({ subsets: ["latin", "cyrillic", "cyrillic-ext"], variable: "--font-body" });
 
-const SITE_URL = "https://mammo.uz";
+const SITE_URL = "https://screening.mammo.uz";
 const SITE_TITLE = "MammoAI — Ayollar salomatligi";
 const SITE_DESCRIPTION =
   "Hayz tsikli, homiladorlik va tibbiy tekshiruvlarni bir joyda kuzating. AI yordamchi, jamiyat va klinikalar — butunlay o'zbek tilida, bepul.";

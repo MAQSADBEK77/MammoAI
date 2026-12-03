@@ -23,7 +23,7 @@ const WAITING_CONTACT_TIMEOUT_MS = 90_000;
 type Phase = "loading" | "notTelegram" | "needsContact" | "waitingContact" | "declined" | "timeout" | "finishing" | "error";
 
 /**
- * Telegram Mini App kirish nuqtasi — BotFather'da shu URL ("https://mammo.uz/tg")
+ * Telegram Mini App kirish nuqtasi — BotFather'da shu URL ("https://screening.mammo.uz/tg")
  * Mini App manzili sifatida ro'yxatdan o'tkaziladi. Butun boshqa ilova (barcha
  * ekranlar) o'zgarishsiz qoladi — bu sahifa faqat autentifikatsiya "qo'lqopi":
  * muvaffaqiyatli tugagach oddiy httpOnly sessiya cookie'si o'rnatiladi va

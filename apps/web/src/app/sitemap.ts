@@ -4,7 +4,7 @@ import type { MetadataRoute } from "next";
 // shaxsiy ekranlar (/asosiy, /profil va h.k.) qidiruv uchun ahamiyatsiz
 // (har bir foydalanuvchida boshqacha ko'rinadi), shuning uchun kiritilmaydi.
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = "https://mammo.uz";
+  const base = "https://screening.mammo.uz";
   const now = new Date();
   return [
     { url: base, lastModified: now, changeFrequency: "weekly", priority: 1 },
