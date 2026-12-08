@@ -127,7 +127,7 @@ export type IllustrationSlotKey =
 export const SLOT_SECTION_LABEL = {
   onboarding: "Ro'yxatdan o'tish (onboarding)",
   screen: "Ilova ekranlari",
-  landing: "Bosh sahifa (mammo.uz)",
+  landing: "Bosh sahifa (screening.mammo.uz)",
 } as const;
 
 export const SLOT_META: Record<IllustrationSlotKey, { section: keyof typeof SLOT_SECTION_LABEL; label: string }> = {

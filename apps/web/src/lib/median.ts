@@ -1,4 +1,4 @@
-// Median.co (median.co) — mavjud mammo.uz saytini native ilova (WebView
+// Median.co (median.co) — mavjud screening.mammo.uz saytini native ilova (WebView
 // wrapper) sifatida qadoqlash uchun foydalanuvchi tomonidan tanlangan xizmat.
 // Median o'zi HECH QANDAY alohida "app" kodini talab qilmaydi — u shunchaki
 // butun saytni WebView ichida ochadi. MUAMMO: shu tufayli bosh sahifa

@@ -107,7 +107,7 @@ export default function AdminYandexMetrikaPage() {
       <div>
         <h1 className="text-2xl font-bold text-text-primary">Yandex Metrika</h1>
         <p className="mt-1 text-sm text-text-secondary">
-          Saytga (mammo.uz) allaqachon ulangan Yandex Metrika hisobingizdan tashrifchi-analitikasini{" "}
+          Saytga (screening.mammo.uz) allaqachon ulangan Yandex Metrika hisobingizdan tashrifchi-analitikasini{" "}
           <code className="rounded bg-surface-muted px-1">/admin/analitika</code> sahifasida ko&apos;rsatish uchun
         </p>
       </div>

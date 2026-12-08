@@ -325,7 +325,7 @@ function LandingTicker({ tags }: { tags: string[] }) {
 }
 
 /**
- * mammo.uz'ga birinchi marta (anonim, ro'yxatdan o'tmagan holatda) kirilganda
+ * screening.mammo.uz'ga birinchi marta (anonim, ro'yxatdan o'tmagan holatda) kirilganda
  * ko'rsatiladigan marketing bosh sahifasi (referens: lalu.uz — foydalanuvchi
  * so'roviga ko'ra 2026-09-16'da ANCHA yaqinroq struktura bilan qayta ishlandi:
  * rangli-so'zli sarlavha, aylanuvchi teg-lenta, muqobil joylashuvli 3 ta

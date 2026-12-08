@@ -72,7 +72,7 @@ function formatCachedAt(iso: string): string {
 }
 
 /**
- * YANDEX-METRIKA-04: mammo.uz'ga ulangan Yandex Metrika hisobidan (haqiqiy
+ * YANDEX-METRIKA-04: screening.mammo.uz'ga ulangan Yandex Metrika hisobidan (haqiqiy
  * VEB-TASHRIF analitikasi) tortib olingan ma'lumot — ATAYLAB alohida bo'lim,
  * yuqoridagi ICHKI `analytics_events` (ilova ichidagi harakat) bilan
  * ARALASHTIRILMAYDI: ikkalasi BOSHQA-BOSHQA narsani o'lchaydi.
@@ -116,7 +116,7 @@ function YandexMetrikaSection() {
             <Emoji e="🌐" /> Yandex Metrika (tashqi veb-trafik)
           </h2>
           <p className="mt-1 text-xs text-text-secondary">
-            mammo.uz&apos;ga ulangan Yandex Metrika hisobidan — bu YUQORIDAGI ichki foydalanuvchi-harakati bilan bir xil
+            screening.mammo.uz&apos;ga ulangan Yandex Metrika hisobidan — bu YUQORIDAGI ichki foydalanuvchi-harakati bilan bir xil
             narsa EMAS, saytga tashqi tashrif statistikasi
           </p>
         </div>

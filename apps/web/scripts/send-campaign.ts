@@ -18,7 +18,7 @@ import { sql, ensureSchema } from "../src/server/db";
 import { sendTelegramMessage, miniAppInlineKeyboard } from "../src/server/telegram-bot";
 
 const CAMPAIGN = process.env.CAMPAIGN_ID ?? "c1";
-const BASE = "https://mammo.uz";
+const BASE = "https://screening.mammo.uz";
 const SEND = process.argv.includes("--send");
 
 // CAMPAIGN-03: birinchi yuborishda 136 tadan 30 tasi xato bergan edi.

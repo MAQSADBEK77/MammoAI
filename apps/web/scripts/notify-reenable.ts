@@ -20,7 +20,7 @@ import { sql } from "../src/server/db";
 import { miniAppInlineKeyboard, sendTelegramMessage } from "../src/server/telegram-bot";
 
 const SEND = process.argv.includes("--send");
-const BASE_URL = process.env.NEXT_PUBLIC_APP_URL ?? "https://mammo.uz";
+const BASE_URL = process.env.NEXT_PUBLIC_APP_URL ?? "https://screening.mammo.uz";
 const DEEP_LINK = `${BASE_URL}/tg?next=${encodeURIComponent("/eslatmalar")}`;
 
 /** Har bir yuborish orasidagi pauza — Telegram'ning umumiy chegarasidan

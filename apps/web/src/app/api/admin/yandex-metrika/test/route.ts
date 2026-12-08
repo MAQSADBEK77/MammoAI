@@ -11,7 +11,7 @@ export async function POST(request: NextRequest) {
     const { visits, days } = await testYandexMetrikaConnection();
     return NextResponse.json({
       ok: true,
-      message: `✅ Ulandi: mammo.uz, so'nggi ${days} kunda ${visits} ta tashrif topildi`,
+      message: `✅ Ulandi: screening.mammo.uz, so'nggi ${days} kunda ${visits} ta tashrif topildi`,
     });
   } catch (error) {
     return jsonError(error);

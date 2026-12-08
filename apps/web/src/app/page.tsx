@@ -15,7 +15,7 @@ export default function RootPage() {
   const { dict } = useI18n();
   const router = useRouter();
 
-  // Sessiyasi bor (onboarding'ni tugatgan) foydalanuvchi mammo.uz'ga qayta
+  // Sessiyasi bor (onboarding'ni tugatgan) foydalanuvchi screening.mammo.uz'ga qayta
   // kirganda to'g'ridan-to'g'ri ilovaga tushadi — landing faqat ANONIM
   // (birinchi marta kirgan yoki hali ro'yxatdan o'tmagan) tashrifchilarga
   // ko'rsatiladi.

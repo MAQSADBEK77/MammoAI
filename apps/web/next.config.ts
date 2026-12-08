@@ -16,7 +16,7 @@ const nextConfig: NextConfig = {
   //
   // DIQQAT — X-Frame-Options va CSP'ning frame-ancestors direktivasi
   // ATAYLAB BU YERDA YO'Q: sayt Median.co (WebView native ilova) va
-  // Telegram Mini App (apps/web/src/app/tg — BotFather'da mammo.uz/tg
+  // Telegram Mini App (apps/web/src/app/tg — BotFather'da screening.mammo.uz/tg
   // Mini App manzili sifatida ro'yxatdan o'tgan) orqali HAM iframe/webview
   // ICHIDA ochiladi. Frame-embedding'ni cheklovchi sarlavhalarni haqiqiy
   // qurilmalarda (Median build + Telegram) sinab ko'rmasdan qo'shish shu

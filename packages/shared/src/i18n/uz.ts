@@ -1904,7 +1904,7 @@ const uz = {
     notSet: "Kiritilmagan",
   },
   // ---------------------------------------------------------------------
-  // Landing (marketing bosh sahifa) — mammo.uz'ga birinchi marta kirganda
+  // Landing (marketing bosh sahifa) — screening.mammo.uz'ga birinchi marta kirganda
   // ko'rsatiladi (faqat anonim, ro'yxatdan o'tmagan tashrifchilarga).
   // ---------------------------------------------------------------------
   landing: {
