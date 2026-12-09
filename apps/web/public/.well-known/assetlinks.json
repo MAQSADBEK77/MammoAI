@@ -5,8 +5,10 @@
       "namespace": "android_app",
       "package_name": "uz.mammoai.app",
       "sha256_cert_fingerprints": [
+        "00:E7:FE:BD:08:19:98:1C:15:A2:15:1D:53:BA:88:75:10:5D:23:5B:B9:C2:D5:97:A4:87:ED:A1:32:A1:8D:05",
         "E5:30:B6:8A:50:FE:16:CA:58:8B:67:91:6B:4C:50:62:A2:01:DA:7B:F6:BE:AE:49:C0:71:FA:4F:30:3F:A4:64",
-        "4D:D2:E1:1E:2B:A2:FC:DB:FC:FC:DD:AA:94:29:06:13:17:F0:C7:95:9D:5A:BE:B3:1B:33:6F:C9:E1:4F:46:EF"
+        "4D:D2:E1:1E:2B:A2:FC:DB:FC:FC:DD:AA:94:29:06:13:17:F0:C7:95:9D:5A:BE:B3:1B:33:6F:C9:E1:4F:46:EF",
+        "79:97:A3:ED:DC:E1:FB:CB:F2:08:0E:42:F5:44:81:68:8B:E6:F2:8E:EB:7A:87:B4:80:25:77:F1:6B:4B:C0:06"
       ]
     }
   }

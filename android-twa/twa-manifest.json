@@ -1,0 +1,42 @@
+{
+  "packageId": "uz.mammoai.app",
+  "host": "screening.mammo.uz",
+  "name": "MammoAI",
+  "launcherName": "MammoAI",
+  "display": "standalone",
+  "themeColor": "#F43F7F",
+  "themeColorDark": "#F43F7F",
+  "navigationColor": "#F43F7F",
+  "navigationColorDark": "#F43F7F",
+  "navigationDividerColor": "#F43F7F",
+  "navigationDividerColorDark": "#F43F7F",
+  "backgroundColor": "#FFFFFF",
+  "enableNotifications": true,
+  "startUrl": "/asosiy",
+  "iconUrl": "https://screening.mammo.uz/icon-512.png",
+  "maskableIconUrl": "https://screening.mammo.uz/icon-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "~/Documents/MammoAI-imzo-kaliti/upload-keystore.jks",
+    "alias": "upload"
+  },
+  "appVersionCode": 100,
+  "appVersion": "1.2.0",
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://screening.mammo.uz/manifest.json",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://screening.mammo.uz/",
+  "minSdkVersion": 24,
+  "orientation": "portrait",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": []
+}

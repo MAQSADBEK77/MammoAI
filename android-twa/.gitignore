@@ -1,0 +1,6 @@
+# Bu papkada faqat twa-manifest.json saqlanadi — Play'dagi Android ilovasi
+# (TWA, uz.mammoai.app) shu fayldan Bubblewrap bilan qayta quriladi.
+# Imzo kaliti va build natijalari HECH QACHON commit qilinmaydi.
+*
+!.gitignore
+!twa-manifest.json
