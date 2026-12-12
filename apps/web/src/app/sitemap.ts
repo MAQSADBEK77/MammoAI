@@ -11,5 +11,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/baholash`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/onboarding`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${base}/maxfiylik`, lastModified: now, changeFrequency: "yearly", priority: 0.3 },
+    { url: `${base}/oferta`, lastModified: now, changeFrequency: "yearly", priority: 0.3 },
   ];
 }

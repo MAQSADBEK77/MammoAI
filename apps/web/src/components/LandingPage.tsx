@@ -674,6 +674,9 @@ export function LandingPage({ onStart }: { onStart: () => void }) {
           <a href="/maxfiylik" className="hover:text-text-primary">
             {l.footerPrivacy}
           </a>
+          <a href="/oferta" className="hover:text-text-primary">
+            {dict.privacy.offerTitle}
+          </a>
           <span>{l.footerRights(new Date().getFullYear())}</span>
         </div>
       </footer>

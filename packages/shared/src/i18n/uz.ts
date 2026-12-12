@@ -214,7 +214,7 @@ const uz = {
     offerSections: [
       {
         title: "1. Umumiy qoidalar",
-        body: "1.1. Ilova operatori — mustaqil dasturchi Maqsadbek Usmonov (\"Operator\").\n1.2. Ilova ayollarning hayz sikli, homiladorlik va umumiy sog'lig'ini shaxsiy kuzatish uchun mo'ljallangan bepul dastur ta'minotidir.\n1.3. Ushbu oferta shartlari Ilovaning yangi versiyalari chiqishi bilan o'zgarishi mumkin — yangilangan matn Ilova ichida e'lon qilinadi.",
+        body: "1.1. Ilova operatori — \"AGORA LABS\" MChJ (\"Operator\").\n1.2. Ilova ayollarning hayz sikli, homiladorlik va umumiy sog'lig'ini shaxsiy kuzatish uchun mo'ljallangan bepul dastur ta'minotidir.\n1.3. Ushbu oferta shartlari Ilovaning yangi versiyalari chiqishi bilan o'zgarishi mumkin — yangilangan matn Ilova ichida e'lon qilinadi.",
       },
       {
         title: "2. Xizmat tavsifi",
@@ -250,7 +250,7 @@ const uz = {
       },
       {
         title: "10. Operator rekvizitlari",
-        body: "Mustaqil dasturchi: Maqsadbek Usmonov\nAloqa uchun: maqsadbekusmonov8@gmail.com",
+        body: "\"AGORA LABS\" mas'uliyati cheklangan jamiyati\nSTIR: 313385186\nManzil: Farg'ona shahri, O'zbekiston\nAloqa uchun: info@mammo.uz",
       },
     ],
     offerCheckboxLabel: "Ommaviy oferta shartlari bilan tanishdim va qabul qilaman",

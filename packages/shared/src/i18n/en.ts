@@ -198,7 +198,7 @@ const en: Dictionary = {
     offerSections: [
       {
         title: "1. General provisions",
-        body: "1.1. The App is operated by independent developer Maqsadbek Usmonov (the \"Operator\").\n1.2. The App is free software intended for personal tracking of the menstrual cycle, pregnancy, and general health.\n1.3. These terms may change as new versions of the App are released — the updated text is published within the App.",
+        body: "1.1. The App is operated by \"AGORA LABS\" LLC (the \"Operator\").\n1.2. The App is free software intended for personal tracking of the menstrual cycle, pregnancy, and general health.\n1.3. These terms may change as new versions of the App are released — the updated text is published within the App.",
       },
       {
         title: "2. Description of the service",
@@ -234,7 +234,7 @@ const en: Dictionary = {
       },
       {
         title: "10. Operator details",
-        body: "Independent developer: Maqsadbek Usmonov\nContact: maqsadbekusmonov8@gmail.com",
+        body: "\"AGORA LABS\" LLC (MChJ)\nTax ID: 313385186\nAddress: Fergana, Uzbekistan\nContact: info@mammo.uz",
       },
     ],
     offerCheckboxLabel: "I have read and agree to the terms of the public offer",
